@@ -1,3 +1,6 @@
+- name: Create local properties
+  run: |
+    touch extracted/local.properties
 name: Build LoadX1 APK
 
 on:
