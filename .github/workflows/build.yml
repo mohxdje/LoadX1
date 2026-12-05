@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'laodx1.zip'
+      - 'loadx1.zip'
       - '.github/workflows/build.yml'
 
 jobs:
