@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o laodX1.zip -d extracted
+          unzip -o loadX1.zip -d extracted
           find extracted -type f \( -name "settings.gradle" -o -name "settings.gradle.kts" \)
 
       - name: Set up Gradle
