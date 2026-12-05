@@ -46,6 +46,7 @@ jobs:
             -keyalg RSA \
             -keysize 2048 \
             -validity 10000
+
       - name: Build APK
         run: |
           PROJECT_DIR=$(dirname "$(find extracted -type f \( -name settings.gradle -o -name settings.gradle.kts \) | head -n 1)")
@@ -54,7 +55,8 @@ jobs:
             exit 1
           fi
           cd "$PROJECT_DIR"
-        
+          gradle assembleDebug
+
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
