@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'laodX1.zip'
+      - 'laodx1.zip'
       - '.github/workflows/build.yml'
 
 jobs:
@@ -23,7 +23,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o loadX1.zip -d extracted
+          unzip -o load11.zip -d extracted
           find extracted -type f \( -name "settings.gradle" -o -name "settings.gradle.kts" \)
 
       - name: Set up Gradle
